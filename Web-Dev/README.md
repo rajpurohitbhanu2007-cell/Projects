@@ -2,6 +2,8 @@
 
 A clean, responsive **Employee Management System** web dashboard built with **HTML5**, **CSS3**, and **Vanilla JavaScript** (no external frameworks or libraries required).
 
+🌐 **Live Website**: [https://projects-680w.netlify.app/](https://projects-680w.netlify.app/)
+
 ---
 
 ## 👥 Team Members

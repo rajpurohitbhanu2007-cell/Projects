@@ -52,6 +52,7 @@ Projects/
 
 ### 3. [Web Development Project](./Web-Dev/)
 - **Topic**: Employee Management System
+- **Live Website**: [https://projects-680w.netlify.app/](https://projects-680w.netlify.app/)
 - **Tech Stack**: HTML5, CSS3, Vanilla JavaScript
 - **Key Concepts**: DOM Manipulation, Event Handling, CSS Grid/Flexbox, LocalStorage API
 - **Modules**:
