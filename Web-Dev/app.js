@@ -23,8 +23,8 @@ const defaultEmployees = [
   },
   {
     id: 102,
-    name: "Bhanu Rajput",
-    email: "bhanu.rajput@company.com",
+    name: "Bhanu Rajpurohit",
+    email: "bhanu.rajpurohit@company.com",
     department: "Engineering",
     position: "Lead Software Architect",
     salary: 110000,
