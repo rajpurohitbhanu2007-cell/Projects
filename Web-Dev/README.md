@@ -13,7 +13,7 @@ A clean, responsive **Employee Management System** web dashboard built with **HT
 | `25egjcc006` | Anjalee |
 | `25egjcc007` | Ankit Saini |
 | `25egjcc008` | Bhanu Pratap |
-| `25egjcc009` | Bhuvnesh Vaisnav |
+| `25egjcc009` | Bhuvnesh Vaishnav |
 
 ---
 

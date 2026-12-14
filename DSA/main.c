@@ -6,7 +6,7 @@
  * - Anjalee          (Roll No: 25egjcc006)
  * - Ankit Saini      (Roll No: 25egjcc007)
  * - Bhanu Pratap     (Roll No: 25egjcc008)
- * - Bhuvnesh Vaisnav (Roll No: 25egjcc009)
+ * - Bhuvnesh Vaishnav (Roll No: 25egjcc009)
  * ============================================================================
  */
 

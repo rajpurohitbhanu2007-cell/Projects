@@ -11,7 +11,7 @@ A multi-project portfolio organizing academic and development projects into dedi
 | `25egjcc006` | Anjalee |
 | `25egjcc007` | Ankit Saini |
 | `25egjcc008` | Bhanu Pratap |
-| `25egjcc009` | Bhuvnesh Vaisnav |
+| `25egjcc009` | Bhuvnesh Vaishnav |
 
 ---
 
